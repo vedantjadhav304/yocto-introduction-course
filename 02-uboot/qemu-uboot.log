@@ -1,0 +1,84 @@
+
+
+U-Boot 2024.10 (Dec 10 2026 - 22:25:31 +0530)
+
+DRAM:  960 MiB
+RPI 4 Model B (0xb03115)
+Core:  173 devices, 14 uclasses, devicetree: board
+MMC:   mmc@7e300000: 0, mmc@7e340000: 1
+Loading Environment from FAT... MMC: no card present
+** Bad device specification mmc 0 **
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+Net:   No ethernet found.
+[?25h
+starting USB...
+No USB controllers found
+Hit any key to stop autoboot:  2  1  0 
+7[r[999;999H[6n8MMC: no card present
+MMC: no card present
+No EFI system partition
+No EFI system partition
+Failed to persist EFI variables
+Missing RNG device for EFI_RNG_PROTOCOL
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+MMC: no card present
+No USB controllers found
+No ethernet found.
+No ethernet found.
+U-Boot> version
+U-Boot 2024.10 (Dec 10 2026 - 22:25:31 +0530)
+
+U-Boot> bdinfo
+boot_params = 0x0000000000000100
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000000000000
+-> size     = 0x000000003c000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000000000000
+flashoffset = 0x0000000000000000
+baudrate    = 115200 bps
+relocaddr   = 0x000000003bf47000
+reloc off   = 0x000000003bec7000
+Build       = 64-bit
+current eth = unknown
+eth-1addr   = (not set)
+IP addr     = <NULL>
+fdt_blob    = 0x000000003bb2bfc0
+new_fdt     = 0x000000003bb2bfc0
+fdt_size    = 0x0000000000016da0
+Video       = hdmi@7ef00700 active
+FB base     = 0x000000003c100000
+FB size     = 640x480x32
+lmb_dump_all:
+ memory.cnt = 0x1 / max = 0x10
+ memory[0]	[0x0-0x3bffffff], 0x3c000000 bytes flags: 0
+ reserved.cnt = 0x3 / max = 0x10
+ reserved[0]	[0x0-0xfff], 0x00001000 bytes flags: 0
+ reserved[1]	[0x3ab02000-0x3bffffff], 0x014fe000 bytes flags: 0
+ reserved[2]	[0xfe100000-0xfe100fff], 0x00001000 bytes flags: 0
+devicetree  = board
+arch_number = 0x0000000000000000
+TLB addr    = 0x000000003bff0000
+irq_sp      = 0x000000003bb2bfb0
+sp start    = 0x000000003bb2bfb0
+Early malloc usage: a00 / 2000
+U-Boot> xq
+Unknown command 'xq' - try 'help'
+U-Boot> quit
+Unknown command 'quit' - try 'help'
+U-Boot> clear
+Unknown command 'clear' - try 'help'
+U-Boot> cd  <INTERRUPT>
+U-Boot> <INTERRUPT>
+U-Boot> <INTERRUPT>
+U-Boot> <INTERRUPT>
+U-Boot> <INTERRUPT>
+U-Boot> 
