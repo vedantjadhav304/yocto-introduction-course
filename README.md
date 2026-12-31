@@ -1,5 +1,7 @@
 # Yocto & Embedded Linux — Introduction Course
 
+#notes - answers.md and notes.md is inside 04-modules folder 
+
 Welcome! 👋
 
 This repository is your starting point for the course's hands-on work. In here you'll find:
