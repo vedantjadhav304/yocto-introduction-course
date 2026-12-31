@@ -1,0 +1,9 @@
+filename:       /home/vedant/l4/04-modules/hello_vedant.ko
+description:    Lecture 04 greeting module with name parameter
+author:         Vedant Jadhav
+license:        GPL
+srcversion:     818E5901DA54AFFE0EE53CA
+depends:        
+name:           hello_vedant
+vermagic:       6.18.70-v8-vedant+ SMP preempt mod_unload modversions aarch64
+parm:           name:Name to greet (charp)

@@ -1,0 +1,1 @@
+savedcmd_hello_vedant.ko := aarch64-linux-ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/vedant/linux/scripts/module.lds -o hello_vedant.ko hello_vedant.o hello_vedant.mod.o .module-common.o

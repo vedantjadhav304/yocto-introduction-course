@@ -1,0 +1,1 @@
+savedcmd_crashme.ko := aarch64-linux-ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T /home/vedant/linux/scripts/module.lds -o crashme.ko crashme.o crashme.mod.o .module-common.o
